@@ -194,11 +194,6 @@ def experiment(n_runs: int = 100,
     return stats
 
 
-# Run the experiment
-if __name__ == "__main__":
-    # Default: 100 runs, verbose
-    stats = experiment(n_runs=100, seed=None, verbose=True)
-
 
 
 
